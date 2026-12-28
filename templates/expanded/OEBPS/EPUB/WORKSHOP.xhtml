@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en" xml:lang="en">
+<head>
+  <title>Editing guide</title>
+  <link rel="stylesheet" href="../STYLES/book.css" />
+</head>
+<body epub:type="backmatter">
+  <section epub:type="appendix" role="doc-appendix">
+    <h1>Editing guide</h1>
+    <p>Make a working copy before you start. The examples live in <code>OEBPS/EPUB</code>. Open any chapter in a plain-text editor to see its tags.</p>
+    <h2>Text and type</h2>
+    <p>Use one <code>h1</code> for the chapter, <code>h2</code> for a section and <code>h3</code> for its subsection. The small chapter label is a paragraph. Use <strong>strong</strong> for importance and <em>em</em> for emphasis. A horizontal rule marks the scene change in <a href="CHAP-01.xhtml">The ticket</a>.</p>
+    <h2>Tables and artwork</h2>
+    <p>Copy a whole <code>table</code> from <a href="CHAP-02.xhtml#timetable">the timetable</a>. Keep its caption and mark each header with a row or column scope. Try fewer columns when large type makes the labels hard to follow.</p>
+    <p>To change the illustration, replace <code>route.svg</code> in <code>IMAGES</code> or register a different image in the manifest. Adapt the alternative text and the caption. The cover has its own file and a separate <code>cover-image</code> entry.</p>
+    <h2>Out and back</h2>
+    <p>Look for <code>call-1</code> in the first chapter. Its link points to <code>NOTES.xhtml#note-1</code>. The note points back to <code>CHAP-01.xhtml#call-1</code>. Give each new pair distinct IDs. <a href="CHAP-01.xhtml#call-1">Try the round trip</a>.</p>
+    <h2>Add or remove a chapter</h2>
+    <p>Copy a chapter, change its title and give it a fresh filename. Register the file once in the manifest of <code>CONTENT.OPF</code>. Insert its ID in the spine where readers should encounter it. Add its link in <code>NAV.xhtml</code>.</p>
+    <p>To remove a chapter, search for its filename first. Fix links from other pages, then remove its contents entry, spine entry, manifest entry and file. Save a backup outside the book first.</p>
+    <h2>Finish your edition</h2>
+    <p>Update the title page, cover artwork, identifier, author, language and modification time. Change the type and spacing in <code>STYLES/book.css</code>. Remove this guide and the sample material, then validate the saved EPUB.</p>
+    <p><a href="NAV.xhtml#toc">Back to contents</a></p>
+  </section>
+</body>
+</html>

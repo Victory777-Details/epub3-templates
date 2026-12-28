@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/"
+         version="3.0" unique-identifier="bookid" xml:lang="en">
+  <metadata>
+    <dc:identifier id="bookid">urn:uuid:0a445a2d-4891-4447-92f4-5ce9b15dd4db</dc:identifier>
+    <dc:title>The Last Ferry</dc:title>
+    <dc:creator>Robin Vale</dc:creator>
+    <dc:language>en</dc:language>
+    <meta property="dcterms:modified">2026-12-28T00:08:51Z</meta>
+    <dc:publisher>West Quay Editions</dc:publisher>
+    <dc:description>A fictional harbour story demonstrating how to put a reflowable book together.</dc:description>
+    <dc:subject>Fiction</dc:subject>
+    <dc:subject>EPUB templates</dc:subject>
+    <dc:date>2026-01-01</dc:date>
+    <meta property="schema:accessibilityFeature">alternativeText</meta>
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityFeature">structuralNavigation</meta>
+    <meta property="schema:accessibilitySummary">The route map has a text alternative. Tables have row and column headings. Notes link back to the text.</meta>
+  </metadata>
+  <manifest>
+    <item id="cover" href="EPUB/COVER.xhtml" media-type="application/xhtml+xml" />
+    <item id="title" href="EPUB/TITLE.xhtml" media-type="application/xhtml+xml" />
+    <item id="rights" href="EPUB/RIGHTS.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav" href="EPUB/NAV.xhtml" media-type="application/xhtml+xml" properties="nav" />
+    <item id="preface" href="EPUB/PREFACE.xhtml" media-type="application/xhtml+xml" />
+    <item id="chap01" href="EPUB/CHAP-01.xhtml" media-type="application/xhtml+xml" />
+    <item id="chap02" href="EPUB/CHAP-02.xhtml" media-type="application/xhtml+xml" />
+    <item id="chap03" href="EPUB/CHAP-03.xhtml" media-type="application/xhtml+xml" />
+    <item id="notes" href="EPUB/NOTES.xhtml" media-type="application/xhtml+xml" />
+    <item id="glossary" href="EPUB/GLOSSARY.xhtml" media-type="application/xhtml+xml" />
+    <item id="refs" href="EPUB/REFS.xhtml" media-type="application/xhtml+xml" />
+    <item id="index" href="EPUB/INDEX.xhtml" media-type="application/xhtml+xml" />
+    <item id="about" href="EPUB/ABOUT.xhtml" media-type="application/xhtml+xml" />
+    <item id="workshop" href="EPUB/WORKSHOP.xhtml" media-type="application/xhtml+xml" />
+    <item id="css" href="STYLES/book.css" media-type="text/css" />
+    <item id="jacket" href="IMAGES/cover.jpg" media-type="image/jpeg" properties="cover-image" />
+    <item id="chart" href="IMAGES/route.svg" media-type="image/svg+xml" />
+  </manifest>
+  <spine>
+    <itemref idref="cover" />
+    <itemref idref="title" />
+    <itemref idref="rights" />
+    <itemref idref="nav" />
+    <itemref idref="preface" />
+    <itemref idref="chap01" />
+    <itemref idref="chap02" />
+    <itemref idref="chap03" />
+    <itemref idref="notes" />
+    <itemref idref="glossary" />
+    <itemref idref="refs" />
+    <itemref idref="index" />
+    <itemref idref="about" />
+    <itemref idref="workshop" />
+  </spine>
+</package>

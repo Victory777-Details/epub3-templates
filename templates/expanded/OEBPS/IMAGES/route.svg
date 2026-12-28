@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446" role="img" aria-labelledby="title desc">
+  <title id="title">The crossing</title>
+  <desc id="desc">The dashed line turns north round the point between West Quay and Bell Island.</desc>
+  <defs>
+    <pattern id="sand" width="11" height="11" patternUnits="userSpaceOnUse">
+      <rect width="11" height="11" fill="#f7dfb0"/>
+      <path d="M0 11L11 0" stroke="#ddb777" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="wave" width="64" height="37" patternUnits="userSpaceOnUse">
+      <path d="M4 8q8 5 16 0t16 0" fill="none" stroke="#99c5c0" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="446" fill="#e5f1ec"/>
+  <rect width="900" height="446" fill="url(#wave)"/>
+  <g fill="url(#sand)" stroke="#154442" stroke-width="4">
+    <path d="M-12 -8H210L182 45L127 63L151 119L90 153L119 226L184 244L183 281L115 287L105 351L182 376L152 463H-12Z"/>
+    <path d="M241 466L235 405L333 316L377 206L415 181L441 248L518 311L519 383L598 422L615 466Z"/>
+    <path d="M658 192L670 143L725 105L751 32L828 19L860 65L825 135L876 176L846 212L751 221L698 273L647 242L635 198Z"/>
+  </g>
+  <path d="M151 268Q227 289 293 185T459 93Q533 93 589 142L674 209" fill="none" stroke="#183f41" stroke-width="7" stroke-dasharray="16 10"/>
+  <path d="M474 77L510 98L471 109L482 96Z" fill="#183f41"/>
+  <g stroke="#163e3f" fill="#f08a48" stroke-width="5">
+    <circle cx="151" cy="268" r="14"/><circle cx="674" cy="209" r="14"/>
+  </g>
+  <g fill="#143637" font-family="sans-serif" font-size="36" font-weight="bold">
+    <text x="32" y="339">West Quay</text>
+    <text x="644" y="331">Bell Island</text>
+    <text x="326" y="368" font-style="italic" font-size="32">The point</text>
+    <text x="308" y="57" font-size="29">25 minutes</text>
+  </g>
+  <path d="M51 105L68 47L85 105L68 95Z" fill="#123b3d"/>
+  <text x="68" y="37" text-anchor="middle" font-size="26" font-family="sans-serif" fill="#123b3d">N</text>
+</svg>

@@ -1,0 +1,46 @@
+/* Keep reading colours and base type size under the reader's control. */
+body { margin: 5%; line-height: 1.5; overflow-wrap: anywhere; }
+h1, h2, h3, caption, dt { line-height: 1.2; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.95em; margin: 0.3em 0 0.85em; letter-spacing: -0.018em; }
+h2 { font-size: 1.35em; margin: 1.45em 0 0.45em; }
+h3 { font-size: 1.05em; font-style: italic; margin: 1.2em 0 0.4em; }
+p { margin: 0.65em 0; orphans: 2; widows: 2; }
+p + p { margin-top: 0; }
+a { color: inherit; text-decoration: underline; }
+a:focus { outline: 0.11em solid currentColor; }
+.label, .imprint, caption, figcaption, .related { font-family: sans-serif; }
+.label { font-size: 0.8em; text-transform: uppercase; letter-spacing: 0.16em; font-weight: bold; }
+.lead { font-size: 1.13em; margin-bottom: 0.75em; }
+.call { padding: 0 0.1em; }
+blockquote { margin: 1.2em 6%; padding-left: 0.9em; border-left: 0.12em solid; font-style: italic; }
+hr { width: 22%; height: 0; border: 0; border-top: 0.08em solid; margin: 1.5em auto; }
+.cover, .title { text-align: center; }
+.cover img { max-width: 100%; width: auto; max-height: 90vh; height: auto; }
+.title { margin: 15% auto 0; }
+.title h1 { font-size: 2.5em; line-height: 1.08; margin: 0.55em 0; }
+.byline { font-size: 1.25em; font-style: italic; }
+.imprint { font-size: 0.85em; }
+nav ol, ol, ul { padding-left: 1.5em; }
+nav ol ol { margin: 0.3em 0 0; font-size: 0.93em; }
+li { margin: 0.5em 0; }
+.plain { list-style-type: none; padding-left: 0; }
+dt { font-weight: bold; margin-top: 1em; }
+dd { margin: 0.4em 0 0 1em; }
+figure { margin: 1.5em 0; page-break-inside: avoid; break-inside: avoid; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption, caption { font-size: 0.92em; text-align: left; line-height: 1.4; padding: 0.55em 0; }
+caption { font-weight: bold; }
+table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 1em 0; }
+tr { page-break-inside: avoid; break-inside: avoid; }
+th, td { text-align: left; padding: 0.35em 0.24em; vertical-align: top; border-bottom: 0.06em solid; overflow-wrap: anywhere; word-wrap: break-word; }
+thead th { border-top: 0.13em solid; border-bottom: 0.13em solid; }
+.number { text-align: right; font-variant-numeric: tabular-nums; }
+.inset { margin: 1.5em 0; border: 0.08em solid; padding: 0.3em 0.85em; }
+.related { margin-top: 2em; padding-top: 0.7em; border-top: 0.08em solid; font-size: 0.92em; }
+code { white-space: normal; overflow-wrap: anywhere; }
+@media screen and (max-width: 30em) {
+  body { margin: 4%; }
+  table { font-size: 0.95em; }
+  th, td { padding: 0.3em 0.16em; }
+  .title h1 { font-size: 2em; }
+}

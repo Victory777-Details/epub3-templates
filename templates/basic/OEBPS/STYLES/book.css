@@ -1,0 +1,8 @@
+body { margin: 5%; line-height: 1.45; }
+h1 { font-size: 1.65em; margin: 1em 0; }
+p { margin: 0; }
+p + p { text-indent: 1.25em; }
+.title { text-align: center; margin-top: 16%; }
+.title p { text-indent: 0; }
+.title .rights { margin-top: 3em; font-size: 0.9em; }
+nav li { margin: 0.6em 0; }

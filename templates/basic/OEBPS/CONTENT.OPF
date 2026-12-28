@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/"
+         version="3.0" unique-identifier="bookid" xml:lang="en">
+  <metadata>
+    <dc:identifier id="bookid">urn:uuid:db4197d2-c073-4323-8b9b-d8e7c54f27d6</dc:identifier>
+    <dc:title>Your Book Title</dc:title>
+    <dc:creator>Author Name</dc:creator>
+    <dc:language>en</dc:language>
+    <meta property="dcterms:modified">2026-12-28T00:08:51Z</meta>
+  </metadata>
+  <manifest>
+    <item id="title" href="EPUB/TITLE.xhtml" media-type="application/xhtml+xml" />
+    <item id="nav" href="EPUB/NAV.xhtml" media-type="application/xhtml+xml" properties="nav" />
+    <item id="chap01" href="EPUB/CHAP-01.xhtml" media-type="application/xhtml+xml" />
+    <item id="chap02" href="EPUB/CHAP-02.xhtml" media-type="application/xhtml+xml" />
+    <item id="chap03" href="EPUB/CHAP-03.xhtml" media-type="application/xhtml+xml" />
+    <item id="about" href="EPUB/ABOUT.xhtml" media-type="application/xhtml+xml" />
+    <item id="css" href="STYLES/book.css" media-type="text/css" />
+  </manifest>
+  <spine>
+    <itemref idref="title" />
+    <itemref idref="nav" />
+    <itemref idref="chap01" />
+    <itemref idref="chap02" />
+    <itemref idref="chap03" />
+    <itemref idref="about" />
+  </spine>
+</package>
