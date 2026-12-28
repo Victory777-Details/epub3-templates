@@ -2,14 +2,14 @@
 
 [Start here](README.md) · [Chapter changes](docs/CHAPTERS.md) · [Customization](docs/CUSTOMIZE.md) · [Validation](docs/CHECKS.md)
 
-## The blank book
+## The Basic starter
 
 | Start with | Where to edit |
 | --- | --- |
 | Book title, creator, language, identifier, update time | [Package metadata](templates/basic/OEBPS/CONTENT.OPF) |
 | Visible title, byline and copyright | [Title page](templates/basic/OEBPS/EPUB/TITLE.xhtml) |
 | Contents | [Navigation](templates/basic/OEBPS/EPUB/NAV.xhtml) |
-| Writing spaces | [Chapter One](templates/basic/OEBPS/EPUB/CHAP-01.xhtml), [Chapter Two](templates/basic/OEBPS/EPUB/CHAP-02.xhtml), [Chapter Three](templates/basic/OEBPS/EPUB/CHAP-03.xhtml) |
+| Replace “Chapter text here.” in each chapter | [Chapter One](templates/basic/OEBPS/EPUB/CHAP-01.xhtml), [Chapter Two](templates/basic/OEBPS/EPUB/CHAP-02.xhtml), [Chapter Three](templates/basic/OEBPS/EPUB/CHAP-03.xhtml) |
 | Short biography | [About the author](templates/basic/OEBPS/EPUB/ABOUT.xhtml) |
 | Margins, spacing and first-line indents | [Basic stylesheet](templates/basic/OEBPS/STYLES/book.css) |
 

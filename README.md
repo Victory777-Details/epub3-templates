@@ -2,26 +2,28 @@
 
 Write a book in **Basic**. Open **Expanded** beside it when you want to see how a table, map, note or index works. Both editions have three chapters, editable source files and a ready-to-open EPUB.
 
-**[Download the complete ZIP](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/epub3-templates.zip)** · [Blank EPUB](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/basic.epub) · [Illustrated EPUB](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/expanded.epub)
+**[Download the complete ZIP](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/epub3-templates.zip)** · [Basic EPUB](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/basic.epub) · [Illustrated EPUB](https://github.com/Victory777-Details/epub3-templates/releases/latest/download/expanded.epub)
 
 **Free for commercial use.** You can customize either template, publish books under your own name and sell them. You can also adapt the example story, cover, map and styles. You can keep the proceeds and publish without attribution or a license notice. [Reuse terms](LICENSE)
 
 [Start writing](#your-first-paragraph) · [Add or remove chapters](docs/CHAPTERS.md) · [Browse examples](INDEX.md) · [Change the design](docs/CUSTOMIZE.md) · [Build and test](docs/CHECKS.md)
 
-| | Basic · blank manuscript | Expanded · The Last Ferry |
+| | Basic · writing starter | Expanded · The Last Ferry |
 | --- | --- | --- |
 | Best for | Starting a book today | Learning by following working examples |
 | Opening pages | Title, byline, copyright line, contents | Illustrated cover, title, publication details, contents and a short guide |
-| Body | Three chapter headings with empty paragraphs | Three chapters of original fiction, a map, two tables, cross-references and notes |
+| Body | Three chapters, each with an editable “Chapter text here.” paragraph | Three chapters of original fiction, a map, two tables, cross-references and notes |
 | Closing pages | An empty author page | Notes, glossary, references, linked index, author page and editing guide |
 | [Open or download](books/) | [Basic EPUB](books/basic.epub?raw=true) | [Expanded EPUB](books/expanded.epub?raw=true) |
 | [Edit the files](templates/) | [Basic source](templates/basic/) | [Expanded source](templates/expanded/) |
+
+Prefer a completely blank book? [Download the original blank edition](https://github.com/Victory777-Details/epub3-templates/releases/download/v1.0.0/basic.epub).
 
 ## Your first paragraph
 
 1. Download the project ZIP and extract it in a private folder. Save a separate working copy for each new book.
 2. Open `books/basic.epub` in an EPUB editor such as [Sigil](https://sigil-ebook.com/sigil/). Use **Save As** to give your copy a new name. A reading app is useful for checking the result.
-3. Find the opening chapter by its heading. Replace the empty `<p></p>` below it with `<p>My first sentence.</p>`. Add a separate pair of paragraph tags for each new paragraph.
+3. Find **Chapter One**. Replace **Chapter text here.** with your opening paragraph. If you edit the markup, keep the opening `<p>` and closing `</p>` tags. Start a new pair of tags for each paragraph.
 4. Replace the sample title and author in both the title page and book metadata. See [Set up your own edition](docs/CUSTOMIZE.md#make-this-your-book) for the identifier and language.
 5. Save, reopen and use the reader’s contents menu to enter the first chapter. Enlarge the text and read the first page.
 

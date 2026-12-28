@@ -52,7 +52,9 @@ Both EPUBs passed EPUBCheck 5.4.0 with zero errors and warnings. A separate link
 
 ### Reader tests on Mac
 
-We imported the same two release files into Apple Books and Thorium Reader 3.5.1 on macOS. You can repeat these checks without editing the files.
+The reader tests below used version 1.0.0. Version 1.0.1 adds the visible sentence “Chapter text here.” under all three Basic headings and gives that starter its own identifier. The illustrated book is unchanged. The revised Basic file passed EPUBCheck, a contents and reading order check, and a text check on the packaged chapters.
+
+For version 1.0.0 we imported both EPUBs into Apple Books and Thorium Reader 3.5.1 on macOS. You can repeat these checks without editing the files.
 
 | Reader | Basic | Expanded · The Last Ferry |
 | --- | --- | --- |

@@ -2,11 +2,11 @@
 <package xmlns="http://www.idpf.org/2007/opf" xmlns:dc="http://purl.org/dc/elements/1.1/"
          version="3.0" unique-identifier="bookid" xml:lang="en">
   <metadata>
-    <dc:identifier id="bookid">urn:uuid:db4197d2-c073-4323-8b9b-d8e7c54f27d6</dc:identifier>
+    <dc:identifier id="bookid">urn:uuid:0d5054e3-0ded-451f-8f6f-159f30492f4e</dc:identifier>
     <dc:title>Your Book Title</dc:title>
     <dc:creator>Author Name</dc:creator>
     <dc:language>en</dc:language>
-    <meta property="dcterms:modified">2026-12-28T00:08:51Z</meta>
+    <meta property="dcterms:modified">2026-12-28T00:39:22Z</meta>
   </metadata>
   <manifest>
     <item id="title" href="EPUB/TITLE.xhtml" media-type="application/xhtml+xml" />
